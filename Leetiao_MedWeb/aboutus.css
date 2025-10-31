@@ -1,0 +1,182 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #fff;
+}
+/*Header*/
+header.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-icon {
+  width: 12px;
+  height: 12px;
+  background-color: purple;
+  border-radius: 50%;
+}
+.logo-icon img {
+  width: 20px;
+  height: 20px;
+}
+
+.logo-text {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+}
+.logo-text a {
+  text-decoration: none;
+  color: inherit;
+}
+
+nav.nav-links {
+  display: flex;
+  gap: 32px;
+  font-size: 14.4px;
+  color: #555;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+.nav-item a {
+  text-decoration: none;
+  color: inherit;
+}
+.nav-item a:hover {
+  color: purple;
+}
+.current {
+  color: purple;
+}
+.current a:hover {
+  color: #333;
+}
+.btn-login {
+  border: 1px solid purple;
+  color: purple;
+  padding: 4px 16px;
+  border-radius: 9999px;
+  background: transparent;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-login:hover {
+  background-color: #f5f0ff;
+}
+/*Main*/
+.maintitle {
+  padding: 50px;
+  text-align: center;
+  font-size: 35px;
+  font-weight: 600;
+}
+.gallery {
+  padding: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding-bottom: 250px;
+}
+.gallery-image {
+  border: 2px solid #6b21a8;
+  box-shadow: 1px 2px 0px;
+  border-radius: 20px;
+  margin: 20px;
+  padding-bottom: 20px;
+}
+.gallery img {
+  width: 200px;
+  height: 200px;
+  border: 1px solid #6b21a8;
+  border-radius: 20px;
+}
+.description {
+  text-align: center;
+}
+/*Footer*/
+.footer {
+  background-color: #f9f9f9;
+  color: #555;
+  font-family: sans-serif;
+  padding-bottom: 5px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.footer h2 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.footer h3 {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+  font-size: 14.4px;
+}
+
+.footer ul li {
+  margin: 6.4px 0;
+}
+
+.footer ul li a {
+  text-decoration: none;
+  color: #555;
+  transition: color 0.3s;
+}
+
+.footer ul li a:hover {
+  color: purple;
+}
+
+.footer .socials a {
+  font-size: 22.4px;
+  margin-right: 16px;
+  color: purple;
+  transition: color 0.3s;
+}
+
+.footer .socials a:hover {
+  color: #6b21a8;
+}
+.footer .maincontactdetails {
+  font-size: 14.4px;
+  margin-right: 16px;
+  color: 555;
+  transition: color 0.3s;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 12px;
+  color: #888;
+  margin-top: 10px;
+}

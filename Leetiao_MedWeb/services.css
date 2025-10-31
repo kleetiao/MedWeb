@@ -1,0 +1,221 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #fff;
+}
+/*Header*/
+header.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-icon {
+  width: 12px;
+  height: 12px;
+  background-color: purple;
+  border-radius: 50%;
+}
+.logo-icon img {
+  width: 20px;
+  height: 20px;
+}
+
+.logo-text {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+}
+.logo-text a {
+  text-decoration: none;
+  color: inherit;
+}
+
+nav.nav-links {
+  display: flex;
+  gap: 32px;
+  font-size: 14.4px;
+  color: #555;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+.nav-item a {
+  text-decoration: none;
+  color: inherit;
+}
+.nav-item a:hover {
+  color: purple;
+}
+.current {
+  color: purple;
+}
+.current a:hover {
+  color: #333;
+}
+.btn-login {
+  border: 1px solid purple;
+  color: purple;
+  padding: 4px 16px;
+  border-radius: 9999px;
+  background: transparent;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-login:hover {
+  background-color: #f5f0ff;
+}
+/*Main*/
+.mainpage {
+  text-align: center;
+  transition: 0.5s;
+  background: #ffffff;
+}
+.mainpage h2 {
+  padding: 50px;
+  background-color: #f9f9f9;
+  color: #053e6d;
+  font-weight: 600;
+  font-size: 50px;
+  padding-top: 20px;
+  border-radius: 20px;
+}
+.wordsservice {
+  padding-right: 50px;
+}
+.row {
+  padding-top: 225px;
+  width: 1000px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 280px;
+  gap: 20px;
+}
+.box {
+  width: 320px;
+  height: 500px;
+  background: #fff;
+  border-radius: 20px;
+  margin: 10px;
+}
+.box img {
+  width: 240px;
+}
+.box h3 {
+  font-size: 25px;
+  padding-top: 20px;
+  color: #6d326d;
+}
+.box p {
+  padding-top: 5px;
+  line-height: 25px;
+}
+.bookcontainer {
+  padding-bottom: 30px;
+}
+.booknow {
+  background-color: #053e6d;
+  border: none;
+  color: white;
+  padding: 2px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.booknow:hover {
+  transform: scale(1.05); /* Make the box grow slightly on hover */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4); /* Enhanced shadow on hover */
+}
+/*Footer*/
+.footer {
+  background-color: #f9f9f9;
+  color: #555;
+  font-family: sans-serif;
+  padding-bottom: 5px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.footer h2 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.footer h3 {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+  font-size: 14.4px;
+}
+
+.footer ul li {
+  margin: 6.4px 0;
+}
+
+.footer ul li a {
+  text-decoration: none;
+  color: #555;
+  transition: color 0.3s;
+}
+
+.footer ul li a:hover {
+  color: purple;
+}
+
+.footer .socials a {
+  font-size: 22.4px;
+  margin-right: 16px;
+  color: purple;
+  transition: color 0.3s;
+}
+
+.footer .socials a:hover {
+  color: #6b21a8;
+}
+.footer .maincontactdetails {
+  font-size: 14.4px;
+  margin-right: 16px;
+  color: 555;
+  transition: color 0.3s;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 12px;
+  color: #888;
+  margin-top: 10px;
+}

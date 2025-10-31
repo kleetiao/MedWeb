@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="reg.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo">
+        <div class="logo-icon"><img src="mainpic/Hope.png" alt="logo" /></div>
+        <div class="logo-text">
+          <a href="index.html">Hope Medical Center</a>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <div class="nav-item other">
+          <a href="gallery.html">Gallery</a>
+        </div>
+        <div class="nav-item other">
+          <a href="services.html">Services</a>
+        </div>
+        <div class="nav-item other">
+          <a href="aboutus.html">Contact us</a>
+        </div>
+        <div class="nav-item other">
+          <a href="review.html">Blog</a>
+        </div>
+        <div class="nav-item current">
+          <a href="reg.html">Register Now</a>
+        </div>
+      </nav>
+      <button class="btn-login">Log in</button>
+    </header>
+    <main class="mainregform">
+      <form action="/submit" method="post">
+        <h1 style="font-family: Helvitica, sans-serif; text-align: center">
+          Sign up!
+        </h1>
+        <p style="font-family: Helvitica sans-serif; text-align: center">
+          Fill in the Areas
+        </p>
+
+        <fieldset>
+          <legend>Sign up</legend>
+
+          <label for="fname">First Name:</label><br />
+          <input type="text" id="fname" name="fname" required /><br /><br />
+
+          <label for="mname">Middle Name:</label><br />
+          <input type="text" id="mname" name="mname" required /><br /><br />
+
+          <label for="lname">Last Name:</label><br />
+          <input type="text" id="lname" name="lname" required /><br /><br />
+
+          <label for="age">Age:</label><br />
+          <input type="number" id="age" name="age" required /><br /><br />
+
+          <label for="email">Email:</label><br />
+          <input type="text" id="email" name="email" required /><br /><br />
+
+          <label for="birthday">Birthday:</label>
+          <input
+            type="date"
+            id="birthday"
+            name="birthday"
+            required
+          /><br /><br />
+
+          <label for="Gender">Gender</label>
+          <input type="radio" name="gender" value="male" />Male
+          <input type="radio" name="gender" value="female" />Female
+          <input type="radio" name="gender" value="others" />Others<br /><br />
+
+          <label for="cnumber">Contact Number:</label>
+          <input type="text" id="number" name="number" required /><br /><br />
+        </fieldset>
+        <br />
+        <fieldset>
+          <legend>Contact Details</legend>
+          <p>Address</p>
+
+          <label for="barangay">Barangay:</label><br />
+          <input
+            type="text"
+            id="barangay"
+            name="barangay"
+            required
+          /><br /><br />
+
+          <label for="street">Street:</label><br />
+          <input type="text" id="street" name="street" required /><br /><br />
+
+          <label for="zone">Zone:</label><br />
+          <input type="text" list="zones" id="zone" name="zone" />
+          <datalist id="zones">
+            <option value="Zone 1"></option>
+            <option value="Zone 2"></option>
+            <option value="Zone 3"></option>
+            <option value="Zone 4"></option>
+            <option value="Zone 5"></option>
+            <option value="Zone 6"></option>
+            <option value="Zone 7"></option>
+            <option value="Zone 8"></option>
+            <option value="Zone 9"></option>
+            <option value="Zone 10"></option></datalist
+          ><br /><br />
+        </fieldset>
+        <br />
+
+        <fieldset>
+          <legend>Health Information</legend>
+          <br />
+
+          <label for="allergies">Existing Medical Condition</label><br /><br />
+
+          <input type="checkbox" id="option 1" name="opntion 1" value="" />
+          <label for="option 1">Hypertension</label><br />
+
+          <input type="checkbox" id="option 2" name="opntion 2" value="" />
+          <label for="option 2">Diabetes</label><br />
+
+          <input type="checkbox" id="option 3" name="opntion 3" value="" />
+          <label for="option 3">Lung disease</label><br />
+
+          <input type="checkbox" id="option 4" name="opntion 4" value="" />
+          <label for="option 4">Heart disease</label><br />
+
+          <input type="checkbox" id="option 5" name="opntion 5" value="" />
+          <label for="option 5">Kidney disease</label><br />
+
+          <input type="checkbox" id="option 6" name="opntion 6" value="" />
+          <label for="option 6">Others:</label>
+          <input
+            type="tel"
+            id="option 6"
+            name="option 6"
+            placeholder=""
+          /><br /><br />
+
+          <label for="allergies">Allergies:</label><br /><br />
+          <input type="checkbox" id="option 7" name="opntion 7" value="" />
+          <label for="option 7"> No known allergies</label><br />
+
+          <input type="checkbox" id="option 8" name="opntion 8" value="" />
+          <label for="option 8"> Eggs or egg products</label><br />
+
+          <input type="checkbox" id="option 9" name="opntion 9" value="" />
+          <label for="option 9">Thimerosal</label><br />
+
+          <input type="checkbox" id="option 10" name="opntion 10" value="" />
+          <label for="option 10"
+            >History of severe reaction to a previous flu vaccine</label
+          ><br />
+
+          <input type="checkbox" id="option 11" name="opntion 11" value="" />
+          <label for="option 11">Others:</label>
+          <input
+            type="tel"
+            id="option 12"
+            name="option 12"
+            placeholder=""
+          /><br /><br />
+
+          <label for="year">Have you had a flu vaccine in the past year?</label
+          ><br />
+          <input type="radio" name="years" value="yes" /> Yes
+          <input type="radio" name="years" value="no" /> No<br /><br />
+          <label for="ify">If yes be specific of what date:</label>
+          <input
+            type="tel"
+            id="option 13"
+            name="option 13"
+            placeholder=""
+          /><br /><br />
+
+          <label for="illness"
+            >Are you currently experiencing any illness?</label
+          ><br />
+          <input type="radio" name="ill" value="yes" /> Yes
+          <input type="radio" name="ill" value="no" /> No<br /><br />
+
+          <label for="pvac"
+            >Are you recently received any previous vaccinations?</label
+          ><br />
+          <input type="radio" name="vacc" value="yes" /> Yes
+          <input type="radio" name="vacc" value="no" /> No<br /><br />
+          <label for="ify">If yes what vaccinations?</label>
+          <input
+            type="tel"
+            id="option 14"
+            name="option 14"
+            placeholder=""
+          /><br /><br />
+
+          <label for="taking">Are you currently taking any medications?</label
+          ><br />
+          <input type="radio" name="med" value="yes" /> Yes
+          <input type="radio" name="med" value="no" /> No<br /><br />
+          <label for="ifyes">If yes be specific:</label>
+          <input
+            type="tel"
+            id="option 15"
+            name="option 15"
+            placeholder=""
+          /><br /><br />
+        </fieldset>
+        <br />
+
+        <p>Comments/Suggestions:</p>
+        <textarea
+          name="message"
+          rows="4"
+          cols="30"
+          placeholder="Your message..."
+        ></textarea
+        ><br /><br />
+
+        <input type="submit" value="Submit" />
+      </form>
+    </main>
+    <footer class="footer">
+      <div class="footer-container">
+        <div>
+          <div class="logo">
+            <h2>Hope Medical Center</h2>
+          </div>
+          <p>Healing with care. Leading with hope.</p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="services.html" target="_blank">Services</a></li>
+            <li><a href="reg.html" target="_blank">Registration</a></li>
+            <li><a href="gallery.html" target="_blank">Gallery</a></li>
+            <li><a href="products.html" target="_blank">Products</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Follow Us</h3>
+          <div class="maincontact">
+            <div class="maincontactdetails">Phone: 09510021603</div>
+            <br />
+            <div class="maincontactdetails">Email: indoslee@gmail.com</div>
+          </div>
+          <br />
+          <div class="socials">
+            <a href="facebook.com"><i class="fab fa-facebook-f"></i></a>
+            <a href="instagram.com"><i class="fab fa-instagram"></i></a>
+            <a href="tiktok.com"><i class="fab fa-tiktok"></i></a>
+            <a href="telegram.com"><i class="fab fa-telegram-plane"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2025 Hope Medical Center. All rights reserved.
+      </div>
+    </footer>
+  </body>
+</html>
+<script>
+  function handleFormSubmission(event) {
+    event.preventDefault();
+
+    const form = event.target;
+
+    const getCheckedValues = (name) => {
+      const checked = Array.from(
+        form.querySelectorAll(`input[name="${name}"]:checked`)
+      );
+      return checked.map((el) => el.value).join(", ") || "None";
+    };
+
+    const formData = {
+      personalDetails: `
+        <h3>Personal Details</h3>
+        <p><strong>First Name:</strong> ${form.fname.value}</p>
+        <p><strong>Middle Name:</strong> ${form.mname.value}</p>
+        <p><strong>Last Name:</strong> ${form.lname.value}</p>
+        <p><strong>Age:</strong> ${form.age.value}</p>
+        <p><strong>Birthday:</strong> ${form.birthday.value}</p>
+        <p><strong>Gender:</strong> ${form.gender.value || "Not selected"}</p>
+        <p><strong>Contact Number:</strong> ${form.number.value}</p>
+      `,
+      contactDetails: `
+        <h3>Contact Details</h3>
+        <p><strong>Barangay:</strong> ${form.barangay.value}</p>
+        <p><strong>Street:</strong> ${form.street.value}</p>
+        <p><strong>Zone:</strong> ${form.zone.value}</p>
+      `,
+      healthInfo: `
+        <h3>Health Information</h3>
+        <p><strong>Conditions:</strong> ${getCheckedValues("opntion")}</p>
+        <p><strong>Allergies:</strong> ${getCheckedValues("opntion")}</p>
+        <p><strong>Previous Flu Vaccine:</strong> ${
+          form.years.value || "Not selected"
+        }</p>
+        <p><strong>Specific Date:</strong> ${form["option 13"].value}</p>
+        <p><strong>Current Illness:</strong> ${
+          form.ill.value || "Not selected"
+        }</p>
+        <p><strong>Recent Vaccination:</strong> ${
+          form.vacc.value || "Not selected"
+        }</p>
+        <p><strong>Vaccination Details:</strong> ${form["option 14"].value}</p>
+        <p><strong>Current Medications:</strong> ${
+          form.med.value || "Not selected"
+        }</p>
+        <p><strong>Medication Details:</strong> ${form["option 15"].value}</p>
+      `,
+      comments: `
+        <h3>Comments/Suggestions</h3>
+        <p>${form.message.value}</p>
+      `,
+    };
+
+    const modal = document.createElement("div");
+    modal.style.position = "fixed";
+    modal.style.top = "50%";
+    modal.style.left = "50%";
+    modal.style.transform = "translate(-50%, -50%)";
+    modal.style.backgroundColor = "#fff";
+    modal.style.padding = "20px";
+    modal.style.boxShadow = "0 4px 8px rgba(0, 0, 0, 0.2)";
+    modal.style.zIndex = "1000";
+    modal.style.maxHeight = "80%";
+    modal.style.overflowY = "auto";
+
+    modal.innerHTML = `
+      <h2>Form Summary</h2>
+      ${formData.personalDetails}
+      ${formData.contactDetails}
+      ${formData.healthInfo}
+      ${formData.comments}
+      <button id="closeModal" style="margin-top: 20px; padding: 10px 20px; background-color: #007BFF; color: white; border: none; cursor: pointer;">Close</button>
+    `;
+
+    document.body.appendChild(modal);
+
+    const overlay = document.createElement("div");
+    overlay.style.position = "fixed";
+    overlay.style.top = "0";
+    overlay.style.left = "0";
+    overlay.style.width = "100%";
+    overlay.style.height = "100%";
+    overlay.style.backgroundColor = "rgba(0, 0, 0, 0.5)";
+    overlay.style.zIndex = "999";
+    document.body.appendChild(overlay);
+
+    document.getElementById("closeModal").addEventListener("click", () => {
+      document.body.removeChild(modal);
+      document.body.removeChild(overlay);
+    });
+  }
+
+  document
+    .querySelector("form")
+    .addEventListener("submit", handleFormSubmission);
+</script>
